@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1756587185 source:c:\users\prati\pratik code\bankmanagementsystem\main.cpp
+	<iostream>
+	<fstream>
+	<iomanip>
+	<string>
+
